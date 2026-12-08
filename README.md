@@ -2,13 +2,20 @@
 
 ### CSE (AIML) Undergraduate | Aspiring AI/ML Engineer
 
-\<p align="center">   \<a href="[https://nandi-boy.github.io/Portfolio/](https://nandi-boy.github.io/Portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/nandi-boy](https://github.com/nandi-boy)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <a href="https://nandi-boy.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/nandi-boy">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning) undergraduate at **Dr. B.C. Roy Engineering College, Durgapur (2023–2027)**.
+I am a B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning) undergraduate at **Dr. B.C. Roy Engineering College, Durgapur (2023–2027)**.
 
 I enjoy building practical AI and Machine Learning applications and exploring how intelligent systems can solve real-world problems.
 
@@ -109,8 +116,10 @@ I'm always interested in connecting with fellow developers, learning new technol
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! 🚀\</b>
-&#x20; \<br>
-&#x20; Let's learn, build, and innovate together.
-\</p>
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 🚀</b>
+  <br>
+  Let's learn, build, and innovate together.
+</p>
