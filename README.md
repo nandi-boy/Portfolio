@@ -13,6 +13,7 @@
     <img src="https://img.shields.io/badge/GITHUB-PROFILE-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
+
 ---
 
 ## 🚀 About Me
@@ -94,7 +95,6 @@ An end-to-end facial emotion recognition system that detects facial expressions 
 
 A robotics project focused on developing a six-legged walking robot.
 
-**Focus:** Robotics and walking mechanism development.
 
 ---
 
@@ -118,7 +118,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 
 ---
 
----
+
 
 <p align="center">
   <b>Thanks for visiting my profile! 🚀</b>
