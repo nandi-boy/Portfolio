@@ -4,14 +4,15 @@
 
 <p align="center">
   <a href="https://nandi-boy.github.io/Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-  &nbsp;
-  <a href="https://github.com/nandi-boy">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/nandi-boy">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 ---
 
 ## 🚀 About Me
