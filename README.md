@@ -4,10 +4,10 @@
 
 <p align="center">
   <a href="https://nandi-boy.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    
   </a>
   <a href="https://github.com/nandi-boy">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+    
   </a>
 </p>
 
